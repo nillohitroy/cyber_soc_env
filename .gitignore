@@ -1,0 +1,4 @@
+.vscode
+openenv_cyber_soc_env.egg-info
+.venv
+__pycache__
